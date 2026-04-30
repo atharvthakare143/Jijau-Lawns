@@ -1,19 +1,20 @@
 :root {
   --primary-gold: #D4AF37;
-  --secondary-gold: #C5A028;
-  --primary-red: #A30000;
-  --secondary-red: #7A0000;
+  --secondary-gold: #B8860B;
+  --gold-gradient: linear-gradient(135deg, #D4AF37 0%, #F5D76E 50%, #B8860B 100%);
+  --primary-red: #8B0000;
+  --secondary-red: #5D0000;
   --white: #FFFFFF;
-  --off-white: #F9F7F2;
-  --dark-gray: #333333;
-  --light-gray: #E0E0E0;
-  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --glass-bg: rgba(255, 255, 255, 0.85);
-  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
-  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
-  --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+  --off-white: #FFFBFA;
+  --dark-gray: #1a1a1a;
+  --light-gray: #f0f0f0;
+  --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+  --shadow-md: 0 10px 20px rgba(0,0,0,0.08);
+  --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
   --accent-font: 'Great Vibes', cursive;
-  --mandala-pattern: url("https://www.transparenttextures.com/patterns/black-paper.png");
+  --mandala-pattern: url("https://www.transparenttextures.com/patterns/pinstripe-light.png");
 }
 
 * {
@@ -21,6 +22,31 @@
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  image-orientation: from-image;
+}
+
+.img-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.rotate-right {
+  transform: rotate(90deg);
+  width: 100vh !important;
+  height: 100vw !important;
+  object-fit: contain !important;
+}
+
+.rotate-left {
+  transform: rotate(-90deg);
 }
 
 body {
@@ -131,26 +157,41 @@ button {
 /* Glassmorphism */
 .glass {
   background: var(--glass-bg);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gold-gradient);
+  opacity: 0.8;
 }
 
 /* Section Styling */
 section {
-  padding: 80px 0;
+  padding: 120px 0;
 }
 
 .section-title {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 80px;
 }
 
 .section-title h2 {
-  font-size: 2.5rem;
+  font-size: 4rem;
+  font-weight: 900;
   position: relative;
   display: inline-block;
-  padding-bottom: 15px;
+  padding-bottom: 20px;
+  letter-spacing: -1px;
 }
 
 .section-title h2::after {

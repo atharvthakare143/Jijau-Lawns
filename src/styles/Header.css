@@ -4,10 +4,14 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  height: 80px;
+  height: 90px;
   display: flex;
   align-items: center;
-  box-shadow: var(--shadow-sm);
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+  transition: var(--transition-smooth);
 }
 
 .header-container {
@@ -25,11 +29,13 @@
 
 .logo-text {
   font-family: 'Playfair Display', serif;
-  font-size: 2rem;
+  font-size: 2.2rem;
   font-weight: 900;
   color: var(--primary-red);
-  letter-spacing: 2px;
-  text-shadow: 1px 1px 0px var(--primary-gold);
+  letter-spacing: 3px;
+  background: linear-gradient(to right, var(--primary-red), var(--primary-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .logo-sub {

@@ -42,19 +42,21 @@
 }
 
 .hero-content h1 {
-  font-size: 5rem;
+  font-size: 6.5rem;
   font-weight: 900;
   color: white;
   margin-bottom: 20px;
-  text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
-  line-height: 1.1;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  line-height: 1;
 }
 
 .hero-tagline {
-  font-size: 1.8rem;
+  font-size: 2.2rem;
   margin-bottom: 40px;
   font-weight: 300;
-  letter-spacing: 2px;
+  letter-spacing: 4px;
+  font-family: var(--accent-font);
+  color: var(--primary-gold);
 }
 
 .delay-1 { animation-delay: 0.3s; }
@@ -132,16 +134,16 @@
 
 .img-stack {
   position: absolute;
-  border-radius: 20px;
+  border-radius: 30px;
   overflow: hidden;
   box-shadow: var(--shadow-lg);
-  border: 5px solid white;
+  border: 8px solid white;
   transition: var(--transition-smooth);
 }
 
 .stack-1 {
-  width: 70%;
-  height: 400px;
+  width: 65%;
+  height: 500px;
   top: 0;
   left: 0;
   z-index: 2;
@@ -149,8 +151,8 @@
 
 .stack-2 {
   width: 60%;
-  height: 350px;
-  bottom: 0;
+  height: 450px;
+  bottom: -50px;
   right: 0;
   z-index: 1;
 }
@@ -159,6 +161,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
 }
 
 .experience-badge {
@@ -249,15 +252,17 @@
 
 .creative-card {
   background: white;
-  border-radius: 30px;
+  border-radius: 40px;
   overflow: hidden;
   box-shadow: var(--shadow-md);
   transition: var(--transition-smooth);
+  border: 1px solid rgba(212, 175, 55, 0.1);
 }
 
 .creative-card:hover {
-  transform: translateY(-15px);
+  transform: translateY(-20px) scale(1.02);
   box-shadow: var(--shadow-lg);
+  border-color: var(--primary-gold);
 }
 
 .card-image {
@@ -315,9 +320,10 @@
 
 /* Parallax Stats */
 .stats-parallax {
-  background: linear-gradient(rgba(163,0,0,0.9), rgba(163,0,0,0.9)), url("/images/exterior.png");
+  background: linear-gradient(rgba(163,0,0,0.9), rgba(163,0,0,0.9)), url("/images/Interior.jpeg");
   background-attachment: fixed;
   background-size: cover;
+  background-position: center;
   padding: 100px 0;
   color: white;
 }

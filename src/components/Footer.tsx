@@ -18,7 +18,7 @@ const Footer: React.FC = () => {
           <div className="social-links">
             <a href="#" className="social-icon"><Globe /></a>
             <a href="#" className="social-icon"><Users /></a>
-            <a href="https://wa.me/919876543210" className="social-icon"><Phone /></a>
+            <a href="https://wa.me/9420286823" className="social-icon"><Phone /></a>
           </div>
         </div>
 
@@ -36,11 +36,11 @@ const Footer: React.FC = () => {
           <h4>Contact Us</h4>
           <div className="contact-item">
             <MapPin size={18} />
-            <p>Plot No. 12, Main Road, Pathardi Phata, Nashik, Maharashtra 422010</p>
+            <p> Chandwad - Manmad Highway Road, Manmad, Maharashtra 423104</p>
           </div>
           <div className="contact-item">
             <Phone size={18} />
-            <p>+91 98765 43210</p>
+            <p>+91 9420286823</p>
           </div>
           <div className="contact-item">
             <Mail size={18} />
@@ -54,10 +54,10 @@ const Footer: React.FC = () => {
       
       {/* Floating Buttons */}
       <div className="floating-actions">
-        <a href="https://wa.me/919876543210" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <a href="https://wa.me/919420286823" className="whatsapp-float" target="_blank" rel="noopener noreferrer">
           <Phone size={24} />
         </a>
-        <a href="tel:+919876543210" className="call-float">
+        <a href="tel:+919420286823" className="call-float">
           <Phone size={24} />
         </a>
       </div>

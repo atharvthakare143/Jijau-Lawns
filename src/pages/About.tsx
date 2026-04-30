@@ -18,7 +18,7 @@ const About: React.FC = () => {
       <section className="about-content container">
         <div className="about-grid">
           <div className="about-image">
-            <img src="/images/exterior.png" alt="Hall Exterior" />
+            <img src="/images/Decoration.jpeg" alt="Hall Decoration" />
           </div>
           <div className="about-text">
             <h3>Our Story</h3>

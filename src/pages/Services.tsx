@@ -27,15 +27,15 @@ const Services: React.FC = () => {
             <h3>{t('services.hall')}</h3>
             <p>Our hall is designed to accommodate large gatherings while maintaining an atmosphere of elegance and comfort.</p>
             <ul className="details-list">
-              <li><CheckCircle size={18} /> Capacity: 1500+ guests (Floating)</li>
-              <li><CheckCircle size={18} /> Centralized Air Conditioning available</li>
-              <li><CheckCircle size={18} /> Grand Stage for Couple</li>
-              <li><CheckCircle size={18} /> Modern Lighting & Sound System</li>
-              <li><CheckCircle size={18} /> Dedicated Dining Area</li>
+              <li><CheckCircle size={18} /> Spacious Open Lawns for grand celebrations</li>
+              <li><CheckCircle size={18} /> High-roof Pandals (Tents) for shade and elegance</li>
+              <li><CheckCircle size={18} /> Vibrant Floral Arrangements & Majestic Stage Decor</li>
+              <li><CheckCircle size={18} /> Capacity: 1500+ guests with ease</li>
+              <li><CheckCircle size={18} /> Wide Entrance for grand Baraat processions</li>
             </ul>
           </div>
           <div className="details-image">
-            <img src="/images/decoration.png" alt="Hall Decoration" />
+            <img src="/images/Decoration.jpeg" alt="Hall Decoration" />
           </div>
         </div>
       </section>

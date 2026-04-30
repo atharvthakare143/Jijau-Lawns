@@ -35,7 +35,7 @@ const Home: React.FC = () => {
     <div className="home-page">
       {/* Hero Section */}
       <section className="hero">
-        <div className="hero-bg" style={{ backgroundImage: 'url("/images/hero.png")' }}></div>
+        <div className="hero-bg" style={{ backgroundImage: 'url("/images/front portion.jpeg")' }}></div>
         <div className="hero-overlay"></div>
         <div className="container hero-content">
           <p className="accent-text fade-in">{language === 'en' ? 'Welcome to' : 'स्वागत आहे'}</p>
@@ -57,10 +57,10 @@ const Home: React.FC = () => {
         <div className="welcome-wrapper">
           <div className="welcome-images">
             <div className="img-stack stack-1">
-              <img src="/images/couple.png" alt="Couple" />
+              <img src="/images/Saptpadi.jpeg" alt="Wedding Ritual" />
             </div>
             <div className="img-stack stack-2">
-              <img src="/images/engagement.png" alt="Engagement" />
+              <img src="/images/Haldi Decoration.jpeg" alt="Haldi" className="rotate-right" />
             </div>
             <div className="experience-badge">
               <span>10+</span>
@@ -98,7 +98,7 @@ const Home: React.FC = () => {
             {services.map((service, index) => (
               <div key={index} className="creative-card">
                 <div className="card-image">
-                  <img src={service.img} alt={t(service.title)} />
+                  <img src="/images/Decoration.jpeg" alt={t(service.title)} />
                   <div className="card-tag">{service.tag}</div>
                 </div>
                 <div className="card-content">
@@ -114,7 +114,7 @@ const Home: React.FC = () => {
       </section>
 
       {/* Parallax Stats Section */}
-      <section className="stats-parallax">
+      <section className="stats-parallax" style={{ backgroundImage: 'linear-gradient(rgba(163,0,0,0.9), rgba(163,0,0,0.9)), url("/images/Interior.jpeg")', backgroundPosition: 'center', backgroundRepeat: 'no-repeat' }}>
         <div className="container stats-grid">
           <div className="stat-box">
             <Users size={50} />

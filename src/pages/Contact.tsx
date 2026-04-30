@@ -54,7 +54,7 @@ const Contact: React.FC = () => {
 
       <section className="map-section">
         <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15004.341103608146!2d73.76678255!3d19.920117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddeb0e7a2b97c1%3A0x7d6f5127602f3a4b!2sPathardi%20Phata%2C%20Nashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1714495000000!5m2!1sen!2sin" 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3742.806371055108!2d74.4164608!3d20.2668636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdc258d4e70cbdd%3A0x20da8865fe7d1774!2z4KSc4KS_4KSc4KS-4KSKIOCksuClieCkqOCljeCkuCDgpIbgpKPgpL8g4KSu4KSC4KSX4KSy4KSV4KS+4KSw4KWN4KSv4KS+4KSy4KSv!5e0!3m2!1sen!2sin!4v1777574881759!5m2!1sen!2sin" 
           width="100%" 
           height="450" 
           style={{ border: 0 }} 
