@@ -1,0 +1,155 @@
+.footer {
+  background: linear-gradient(135deg, #1a1a1a 0%, #330000 100%);
+  color: #fff;
+  padding: 80px 0 20px;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(to right, var(--primary-gold), var(--primary-red), var(--primary-gold));
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.logo.white .logo-text {
+  color: white;
+  text-shadow: none;
+}
+
+.footer-tagline {
+  color: var(--primary-gold);
+  font-family: var(--accent-font);
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+}
+
+.footer h4 {
+  color: var(--white);
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.footer h4::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: var(--primary-gold);
+}
+
+.footer-info p {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #fff;
+  transition: var(--transition-smooth);
+}
+
+.social-icon:hover {
+  background: var(--primary-gold);
+  transform: translateY(-3px);
+}
+
+.footer-links ul li {
+  margin-bottom: 12px;
+}
+
+.footer-links ul li a {
+  color: #ccc;
+}
+
+.footer-links ul li a:hover {
+  color: var(--primary-gold);
+  padding-left: 5px;
+}
+
+.contact-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Floating Actions */
+.floating-actions {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1001;
+}
+
+.whatsapp-float, .call-float {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition-smooth);
+}
+
+.whatsapp-float {
+  background: #25d366;
+}
+
+.call-float {
+  background: var(--primary-red);
+}
+
+.whatsapp-float:hover, .call-float:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .floating-actions {
+    bottom: 20px;
+    right: 20px;
+  }
+  
+  .whatsapp-float, .call-float {
+    width: 45px;
+    height: 45px;
+  }
+}
